@@ -1,0 +1,10 @@
+# etiqueta | puntos | filtro -Dtest de surefire (o MANUAL) | ficheros de test a copiar (relativos a src/test/java/)
+# Simulacro: cancelar una reserva. Mismo reparto de puntos que el examen (A 3 · B 1,5 · C 2,5).
+A-memoria | 0.5  | ReservaCancelarDaoMemoriaTest | es/dwes/apartamentos/dao/ReservaCancelarContratoTest.java es/dwes/apartamentos/dao/ReservaCancelarDaoMemoriaTest.java
+A-jdbc    | 1.25 | ReservaCancelarDaoJdbcTest    | es/dwes/apartamentos/dao/ReservaCancelarContratoTest.java es/dwes/apartamentos/dao/ReservaCancelarDaoJdbcTest.java
+A-jpa     | 1.25 | ReservaCancelarDaoJpaTest     | es/dwes/apartamentos/dao/ReservaCancelarContratoTest.java es/dwes/apartamentos/dao/ReservaCancelarDaoJpaTest.java
+B1-cancelar  | 0.5 | ReservaCancelarServiceTest#cancelar* | es/dwes/apartamentos/servicio/ReservaCancelarServiceTest.java
+B2-ingresos  | 0.5 | ReservaCancelarServiceTest#losIngresos*+sinReservas* | es/dwes/apartamentos/servicio/ReservaCancelarServiceTest.java
+B3-test-javadoc | 0.5 | MANUAL | un test propio de cancelar con nombre descriptivo + Javadoc en cancelar e ingresosDelApartamento
+C1-cancelar | 2.0 | CancelarReservaWeb*Test#cancelarCambia*+sinId*+unaQueNoExiste*+cancelarUnaYa*+unaVezCancelada*+cancelarPorGet* | es/dwes/apartamentos/web/CancelarReservaWebTest.java es/dwes/apartamentos/web/CancelarReservaWebJdbcTest.java es/dwes/apartamentos/web/CancelarReservaWebMemoriaTest.java
+C2-ingresos | 0.5 | CancelarReservaWeb*Test#laVista* | es/dwes/apartamentos/web/CancelarReservaWebTest.java es/dwes/apartamentos/web/CancelarReservaWebJdbcTest.java es/dwes/apartamentos/web/CancelarReservaWebMemoriaTest.java
